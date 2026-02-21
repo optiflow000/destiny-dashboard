@@ -2,7 +2,7 @@
 
 Este projeto é um dashboard interativo desenvolvido em Python para visualizar estatísticas de atividades do jogo **Destiny 2**, como modos PvE, Raids e Masmorras.
 
-Os dados são carregados diretamente de planilhas online (Google Sheets) e atualizados em tempo real.
+Os dados são carregados diretamente de planilhas online (Google Sheets) e atualizados em tempo real e com segurança.
 
 ## Funcionalidades
 
